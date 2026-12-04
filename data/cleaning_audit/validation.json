@@ -1,0 +1,73 @@
+{
+  "source_files": [
+    {
+      "name": "ebd_CA-BC-CO_smp_relSep-2026_sampling.txt",
+      "bytes": 28373083,
+      "sha256": "d2fb0e58ec04bba2a35114cf80ad6bdac82783aee598c40c689d847cd4b1be67"
+    },
+    {
+      "name": "ebd_CA-BC-CO_smp_relSep-2026.txt",
+      "bytes": 566323363,
+      "sha256": "dd5564cab4bd877f8597f12fe2b6be6697cafc6be6b66413e90b3a05751318a6"
+    }
+  ],
+  "stages": {
+    "sampling_all": 113718,
+    "sampling_region": 113718,
+    "sampling_year_month": 23441,
+    "sampling_complete": 18197,
+    "sampling_stationary_traveling": 18134,
+    "sampling_valid_date_coordinates": 18134,
+    "observations_all": 1485137,
+    "observations_eligible_checklist": 351610,
+    "observations_approved": 351610,
+    "observations_resolved_to_species": 348911,
+    "checklist_species_pairs_before_shared_dedup": 348321,
+    "date_conflict_groups_excluded": 1,
+    "date_conflict_checklists_excluded": 3,
+    "independent_events": 14325,
+    "shared_duplicate_checklists_removed": 3806,
+    "final_species_presence_rows": 264744,
+    "final_species": 267,
+    "events_without_retained_species": 23
+  },
+  "approved_categories": {
+    "spuh": 1541,
+    "species": 342094,
+    "issf": 6346,
+    "intergrade": 42,
+    "form": 471,
+    "domestic": 657,
+    "slash": 310,
+    "hybrid": 149
+  },
+  "validation": "passed",
+  "shared_metadata_conflict_rows": 61,
+  "output_csv_bytes": {
+    "checklists_all.csv": 2393536,
+    "checklists_apr_may.csv": 1502939,
+    "checklists_jun_jul.csv": 890821,
+    "checklist_deduplication.csv": 1178690,
+    "cleaning_counts.csv": 607,
+    "excluded_taxa.csv": 3277,
+    "preview_apr_may_100.csv": 10879,
+    "preview_jun_jul_100.csv": 11044,
+    "shared_event_metadata_conflicts.csv": 3527,
+    "species.csv": 15372,
+    "species_presence_all.csv": 29058244,
+    "species_presence_apr_may.csv": 18434003,
+    "species_presence_jun_jul.csv": 10624344,
+    "summary_by_year_season.csv": 445,
+    "taxonomy_mapping.csv": 15087,
+    "by_year\\presence_2021_apr_may.csv": 4548807,
+    "by_year\\presence_2021_jun_jul.csv": 1866451,
+    "by_year\\presence_2022_apr_may.csv": 3844602,
+    "by_year\\presence_2022_jun_jul.csv": 1820866,
+    "by_year\\presence_2023_apr_may.csv": 3372322,
+    "by_year\\presence_2023_jun_jul.csv": 2151455,
+    "by_year\\presence_2024_apr_may.csv": 3098440,
+    "by_year\\presence_2024_jun_jul.csv": 2380354,
+    "by_year\\presence_2025_apr_may.csv": 3570244,
+    "by_year\\presence_2025_jun_jul.csv": 2405630
+  }
+}

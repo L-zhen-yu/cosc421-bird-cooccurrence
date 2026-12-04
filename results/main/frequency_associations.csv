@@ -1,0 +1,17 @@
+"season","kind","metric","spearman_frequency","top20_intersection","top20_jaccard"
+"apr_may","raw","degree",0.959013239742924,16,0.666666666666667
+"apr_may","raw","strength",0.996560576287464,20,1
+"apr_may","raw","betweenness",0.475162185178721,14,0.538461538461538
+"apr_may","raw","participation",0.171358141372733,0,0
+"jun_jul","raw","degree",0.948024432744754,13,0.481481481481481
+"jun_jul","raw","strength",0.99561253956823,19,0.904761904761905
+"jun_jul","raw","betweenness",0.40966481589683,10,0.333333333333333
+"jun_jul","raw","participation",0.349116877705436,0,0
+"apr_may","backbone","degree",0.920111732034998,11,0.379310344827586
+"apr_may","backbone","strength",-0.00289505956904059,0,0
+"apr_may","backbone","betweenness",-0.657511928399949,0,0
+"apr_may","backbone","participation",0.39821692458271,9,0.290322580645161
+"jun_jul","backbone","degree",0.866197956128716,8,0.25
+"jun_jul","backbone","strength",-0.178796530659545,0,0
+"jun_jul","backbone","betweenness",-0.728148169697288,0,0
+"jun_jul","backbone","participation",0.397993710668112,1,0.0256410256410256

@@ -1,0 +1,3 @@
+"season","total_species","nonisolated","matched","coverage","habitat_categories","communities","chi_square","p_monte_carlo","cramers_v","NMI","p_holm"
+"apr_may",236,235,231,0.982978723404255,11,4,220.698311824787,1e-04,0.564329675306155,0.29246649771788,2e-04
+"jun_jul",206,205,201,0.980487804878049,11,4,276.413096040253,1e-04,0.677049858464051,0.390519428052191,2e-04

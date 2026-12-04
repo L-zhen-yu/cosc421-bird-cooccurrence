@@ -1,0 +1,11 @@
+# Local editor and session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+__MACOSX/
+__pycache__/
+*.pyc
+# Regenerated model cache; tabular and GraphML outputs are retained.
+results/main/models.rds

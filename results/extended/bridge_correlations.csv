@@ -1,0 +1,17 @@
+"season","metric","predictor","spearman","n"
+"apr_may","degree","freq",0.920111732034998,236
+"apr_may","degree","observed_localities",0.89098852926472,236
+"apr_may","strength","freq",-0.00289505956904059,236
+"apr_may","strength","observed_localities",-0.0210747132402487,236
+"apr_may","betweenness","freq",-0.657511928399949,236
+"apr_may","betweenness","observed_localities",-0.668735687492382,236
+"apr_may","participation","freq",0.398243949471169,236
+"apr_may","participation","observed_localities",0.45750418856842,236
+"jun_jul","degree","freq",0.866197956128716,206
+"jun_jul","degree","observed_localities",0.861145925294435,206
+"jun_jul","strength","freq",-0.178796530659545,206
+"jun_jul","strength","observed_localities",-0.227883399513038,206
+"jun_jul","betweenness","freq",-0.728148169697288,206
+"jun_jul","betweenness","observed_localities",-0.728440927504056,206
+"jun_jul","participation","freq",0.397993710668112,206
+"jun_jul","participation","observed_localities",0.432909168565393,206

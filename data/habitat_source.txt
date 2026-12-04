@@ -1,0 +1,8 @@
+BIRDBASE v2025.1, Sekercioglu et al. (2025).
+Dataset DOI: https://doi.org/10.6084/m9.figshare.27051040.v1
+Article DOI: https://doi.org/10.1038/s41597-025-05615-3
+Source workbook: BIRDBASE v2025.1 Sekercioglu et al. Final.xlsx
+Source MD5: 36d53d59af1e449db1fc4c30062d9d1f
+Worksheet: Data. Scientific names: eBird/Clements (V2024b). Trait: Primary Habitat.
+Only these two source columns are retained. License: CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/

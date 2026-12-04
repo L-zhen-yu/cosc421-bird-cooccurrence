@@ -1,0 +1,58 @@
+﻿category,scientific_name,reason,source_rows
+domestic,Anas platyrhynchos,excluded_taxon_category,3
+domestic,Columba livia,excluded_taxon_category,654
+hybrid,Aechmophorus occidentalis x clarkii,excluded_taxon_category,10
+hybrid,Anser albifrons x Branta hutchinsii,excluded_taxon_category,1
+hybrid,Larus delawarensis x californicus,excluded_taxon_category,1
+hybrid,Larus occidentalis x glaucescens,excluded_taxon_category,57
+hybrid,Larus smithsonianus x glaucescens,excluded_taxon_category,34
+hybrid,Larus smithsonianus x hyperboreus,excluded_taxon_category,1
+hybrid,Mareca americana x Anas acuta,excluded_taxon_category,5
+hybrid,Mareca penelope x americana,excluded_taxon_category,25
+hybrid,Mareca strepera x Anas platyrhynchos,excluded_taxon_category,1
+hybrid,Selasphorus calliope x rufus,excluded_taxon_category,2
+hybrid,Spatula discors x clypeata,excluded_taxon_category,1
+hybrid,Spatula discors x cyanoptera,excluded_taxon_category,10
+hybrid,Sphyrapicus nuchalis x ruber,excluded_taxon_category,1
+intergrade,Anas crecca,excluded_taxon_category,2
+intergrade,Colaptes auratus,excluded_taxon_category,16
+intergrade,Setophaga coronata,excluded_taxon_category,24
+slash,Accipiter striatus/Astur cooperii,excluded_taxon_category,37
+slash,Aechmophorus occidentalis/clarkii,excluded_taxon_category,3
+slash,Aythya marila/affinis,excluded_taxon_category,230
+slash,Bucephala clangula/islandica,excluded_taxon_category,30
+slash,Cygnus buccinator/columbianus,excluded_taxon_category,5
+slash,Dryobates pubescens/Leuconotopicus villosus,excluded_taxon_category,1
+slash,Limnodromus griseus/scolopaceus,excluded_taxon_category,4
+spuh,Accipitridae sp. (eagle sp.),excluded_taxon_category,1
+spuh,Accipitridae sp. (hawk sp.),excluded_taxon_category,1
+spuh,Accipitriformes/Falconiformes sp.,excluded_taxon_category,2
+spuh,Aerospiza/Tachyspiza/Accipiter/Astur sp.,excluded_taxon_category,43
+spuh,Anatidae (duck sp.),excluded_taxon_category,40
+spuh,Anatidae (goose sp.),excluded_taxon_category,2
+spuh,Anatidae sp. (dabbling duck sp.),excluded_taxon_category,18
+spuh,Aves sp.,excluded_taxon_category,3
+spuh,Buteo sp.,excluded_taxon_category,1
+spuh,Calidris sp. (peep sp.),excluded_taxon_category,9
+spuh,Catharus sp.,excluded_taxon_category,2
+spuh,Charadriidae sp.,excluded_taxon_category,1
+spuh,Charadriiformes sp. (shorebird sp.),excluded_taxon_category,5
+spuh,Columbidae sp.,excluded_taxon_category,2
+spuh,Empidonax sp.,excluded_taxon_category,121
+spuh,Falco sp.,excluded_taxon_category,19
+spuh,Gavia sp.,excluded_taxon_category,4
+spuh,Hirundinidae sp.,excluded_taxon_category,432
+spuh,Icteridae sp.,excluded_taxon_category,18
+spuh,Larinae sp.,excluded_taxon_category,321
+spuh,Larus sp.,excluded_taxon_category,2
+spuh,Loxia sp.,excluded_taxon_category,1
+spuh,Mergellus/Lophodytes/Mergus sp.,excluded_taxon_category,1
+spuh,Parulidae sp.,excluded_taxon_category,11
+spuh,Passerellidae sp.,excluded_taxon_category,3
+spuh,Passeriformes sp.,excluded_taxon_category,45
+spuh,Picidae sp.,excluded_taxon_category,7
+spuh,Selasphorus sp.,excluded_taxon_category,1
+spuh,Sitta sp.,excluded_taxon_category,4
+spuh,Strigiformes sp.,excluded_taxon_category,1
+spuh,Tetraoninae sp.,excluded_taxon_category,2
+spuh,Trochilidae sp.,excluded_taxon_category,418

@@ -1,0 +1,7 @@
+99 null draws per season combine reproducible batches of 19 and 80 draws.
+Extended null seed: 8421. Trading-length diagnostic seed: 9421. Year checks seed: 6421.
+Each null matrix is independently started from the observed matrix; row/column totals are asserted.
+Trading-length sensitivity does not establish stationary sampling or remove environmental/observer dependence.
+Year comparisons contain 30 matched draws per year; ranges describe repeated subsamples, not population confidence intervals.
+observed_localities is sampled locality coverage, not true range or habitat breadth.
+Rank-adjusted participation is descriptive and does not establish an ecological mechanism.

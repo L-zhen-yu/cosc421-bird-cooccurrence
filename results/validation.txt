@@ -1,0 +1,41 @@
+PASS: Event identifiers unique 
+PASS: Event-species pairs unique 
+PASS: Presence rows have checklist metadata 
+PASS: Target years 
+PASS: Target months 
+PASS: Target region and complete checklists 
+PASS: Supported checklist protocols 
+PASS: Degree sum equals twice edge count 
+PASS: Undirected density formula 
+PASS: apr_may raw GraphML node/edge counts reconcile 
+PASS: apr_may raw graph has no loops or duplicate edges 
+PASS: apr_may raw weights are shared checklist counts 
+PASS: apr_may backbone GraphML node/edge counts reconcile 
+PASS: apr_may backbone graph has no loops or duplicate edges 
+PASS: apr_may backbone edges satisfy the stated rule 
+PASS: jun_jul raw GraphML node/edge counts reconcile 
+PASS: jun_jul raw graph has no loops or duplicate edges 
+PASS: jun_jul raw weights are shared checklist counts 
+PASS: jun_jul backbone GraphML node/edge counts reconcile 
+PASS: jun_jul backbone graph has no loops or duplicate edges 
+PASS: jun_jul backbone edges satisfy the stated rule 
+PASS: 100 paired seasonal draws 
+PASS: 3063 matched checklists per season and draw 
+PASS: Species sets have equal size within each paired draw 
+PASS: apr_may main and supplementary degree agree 
+PASS: apr_may main and supplementary strength agree 
+PASS: jun_jul main and supplementary degree agree 
+PASS: jun_jul main and supplementary strength agree 
+PASS: 19 null draws per season 
+PASS: Habitat matching coverage reconciles 
+Main graph clustering uses local coefficients with degree 0/1 assigned zero.
+Degree centralization uses the explicit igraph reference normalizer, loops=TRUE.
+Null comparison remains exploratory and conditional on the fixed-margin model.
+PASS: 99 extended null draws per season 
+PASS: Extended null identifiers unique 
+PASS: 30 paired draws for each of five years 
+Trading-length sensitivity was measured; convergence is not established by this diagnostic.
+PASS: Saved event IDs cover all 100 paired matched draws 
+PASS: No duplicate selected event within a draw and season 
+PASS: Selected event IDs exist in checklist data 
+PASS: Every pooled draw matches year, locality and protocol counts exactly 
